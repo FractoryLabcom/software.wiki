@@ -1,5 +1,5 @@
 # DFNLab
-_The name has still to be validated _
+_The name has still to be validated_
 
 ## Introduction
 
